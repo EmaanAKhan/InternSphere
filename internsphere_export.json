@@ -1,0 +1,290 @@
+{
+  "internships": [
+    {
+      "id": 1,
+      "title": "Software Engineering Intern",
+      "company": "Google",
+      "skills": ["C++", "Python", "Algorithms"],
+      "priority": 95,
+      "location": "Mountain View",
+      "type": "Tech",
+      "stipend": "$1950/month",
+      "duration": "3 months",
+      "rating": 4.75
+    },
+    {
+      "id": 2,
+      "title": "Data Science Intern",
+      "company": "Meta",
+      "skills": ["Python", "Machine Learning", "Statistics"],
+      "priority": 90,
+      "location": "Menlo Park",
+      "type": "Tech",
+      "stipend": "$1900/month",
+      "duration": "3 months",
+      "rating": 4.5
+    },
+    {
+      "id": 3,
+      "title": "Frontend Developer Intern",
+      "company": "Netflix",
+      "skills": ["JavaScript", "React", "CSS"],
+      "priority": 85,
+      "location": "Los Gatos",
+      "type": "Tech",
+      "stipend": "$1850/month",
+      "duration": "3 months",
+      "rating": 4.25
+    },
+    {
+      "id": 4,
+      "title": "Backend Engineer Intern",
+      "company": "Amazon",
+      "skills": ["Java", "AWS", "Databases"],
+      "priority": 88,
+      "location": "Seattle",
+      "type": "Tech",
+      "stipend": "$1880/month",
+      "duration": "3 months",
+      "rating": 4.4
+    },
+    {
+      "id": 5,
+      "title": "Mobile Developer Intern",
+      "company": "Apple",
+      "skills": ["Swift", "iOS", "Mobile"],
+      "priority": 92,
+      "location": "Cupertino",
+      "type": "Tech",
+      "stipend": "$1920/month",
+      "duration": "3 months",
+      "rating": 4.6
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Data Structures & Algorithms",
+      "provider": "MIT",
+      "skills": ["C++", "Algorithms"],
+      "duration": 12,
+      "rating": 4.2
+    },
+    {
+      "id": 2,
+      "title": "Machine Learning Fundamentals",
+      "provider": "Stanford",
+      "skills": ["Python", "Machine Learning"],
+      "duration": 16,
+      "rating": 4.6
+    },
+    {
+      "id": 3,
+      "title": "Web Development Bootcamp",
+      "provider": "FreeCodeCamp",
+      "skills": ["JavaScript", "React", "CSS"],
+      "duration": 20,
+      "rating": 4
+    },
+    {
+      "id": 4,
+      "title": "Cloud Computing with AWS",
+      "provider": "AWS",
+      "skills": ["AWS", "Databases"],
+      "duration": 8,
+      "rating": 4.8
+    },
+    {
+      "id": 5,
+      "title": "iOS Development",
+      "provider": "Apple",
+      "skills": ["Swift", "iOS", "Mobile"],
+      "duration": 14,
+      "rating": 4.4
+    }
+  ],
+  "companies": [
+    {
+      "id": 1,
+      "name": "Google",
+      "industry": "Technology",
+      "rating": 95
+    },
+    {
+      "id": 2,
+      "name": "Meta",
+      "industry": "Social Media",
+      "rating": 90
+    },
+    {
+      "id": 3,
+      "name": "Netflix",
+      "industry": "Entertainment",
+      "rating": 85
+    },
+    {
+      "id": 4,
+      "name": "Amazon",
+      "industry": "E-commerce",
+      "rating": 88
+    },
+    {
+      "id": 5,
+      "name": "Apple",
+      "industry": "Technology",
+      "rating": 92
+    }
+  ],
+  "startups": [
+    {
+      "id": 1,
+      "name": "TechFlow",
+      "description": "AI-powered workflow automation platform that helps teams streamline their processes with intelligent task management, automated workflows, and real-time collaboration tools",
+      "stage": "Series A",
+      "website": "https://techflow.com",
+      "logo": "https://logo.clearbit.com/notion.so",
+      "teamSize": 45,
+      "funding": "$8M",
+      "location": "San Francisco, CA",
+      "industry": "AI & Automation",
+      "techStack": ["Python", "TensorFlow", "React", "AWS"],
+      "founded": "2021",
+      "openPositions": 8
+    },
+    {
+      "id": 2,
+      "name": "DataViz Pro",
+      "description": "Advanced data visualization and analytics platform that transforms complex datasets into beautiful, interactive dashboards with AI-powered insights and real-time collaboration",
+      "stage": "Seed",
+      "website": "https://datavizpro.com",
+      "logo": "https://logo.clearbit.com/tableau.com",
+      "teamSize": 12,
+      "funding": "$2.5M",
+      "location": "Austin, TX",
+      "industry": "Data Analytics",
+      "techStack": ["JavaScript", "D3.js", "Python", "PostgreSQL"],
+      "founded": "2022",
+      "openPositions": 5
+    },
+    {
+      "id": 3,
+      "name": "MobileFirst",
+      "description": "Mobile-first development tools and framework that enables developers to build cross-platform apps faster with pre-built components, testing tools, and deployment automation",
+      "stage": "Series B",
+      "website": "https://mobilefirst.com",
+      "logo": "https://logo.clearbit.com/flutter.dev",
+      "teamSize": 78,
+      "funding": "$15M",
+      "location": "Seattle, WA",
+      "industry": "Developer Tools",
+      "techStack": ["React Native", "Swift", "Kotlin", "Firebase"],
+      "founded": "2020",
+      "openPositions": 12
+    },
+    {
+      "id": 4,
+      "name": "CloudSync",
+      "description": "Real-time cloud synchronization service that keeps your data in perfect sync across all devices with end-to-end encryption, conflict resolution, and offline support",
+      "stage": "Pre-seed",
+      "website": "https://cloudsync.com",
+      "logo": "https://logo.clearbit.com/dropbox.com",
+      "teamSize": 8,
+      "funding": "$500K",
+      "location": "Remote",
+      "industry": "Cloud Storage",
+      "techStack": ["Go", "Kubernetes", "Redis", "MongoDB"],
+      "founded": "2023",
+      "openPositions": 3
+    },
+    {
+      "id": 5,
+      "name": "DevTools Plus",
+      "description": "Enhanced developer productivity suite with AI code completion, intelligent debugging, performance monitoring, and seamless integration with popular IDEs and version control systems",
+      "stage": "Series A",
+      "website": "https://devtoolsplus.com",
+      "logo": "https://logo.clearbit.com/github.com",
+      "teamSize": 32,
+      "funding": "$6M",
+      "location": "Boston, MA",
+      "industry": "Developer Tools",
+      "techStack": ["TypeScript", "Node.js", "Docker", "GraphQL"],
+      "founded": "2021",
+      "openPositions": 6
+    },
+    {
+      "id": 6,
+      "name": "HealthTech AI",
+      "description": "Revolutionary healthcare platform using AI to predict patient outcomes, optimize treatment plans, and reduce hospital readmissions through advanced machine learning algorithms",
+      "stage": "Series C",
+      "website": "https://healthtechai.com",
+      "logo": "https://logo.clearbit.com/zocdoc.com",
+      "teamSize": 120,
+      "funding": "$35M",
+      "location": "New York, NY",
+      "industry": "HealthTech",
+      "techStack": ["Python", "TensorFlow", "HIPAA", "AWS"],
+      "founded": "2019",
+      "openPositions": 15
+    },
+    {
+      "id": 7,
+      "name": "EduLearn",
+      "description": "Interactive online learning platform with personalized AI tutors, gamified lessons, and real-time progress tracking for students of all ages and skill levels",
+      "stage": "Series A",
+      "website": "https://edulearn.com",
+      "logo": "https://logo.clearbit.com/coursera.org",
+      "teamSize": 55,
+      "funding": "$10M",
+      "location": "Palo Alto, CA",
+      "industry": "EdTech",
+      "techStack": ["React", "Python", "WebRTC", "PostgreSQL"],
+      "founded": "2020",
+      "openPositions": 9
+    },
+    {
+      "id": 8,
+      "name": "FinFlow",
+      "description": "Modern fintech platform for small businesses offering automated bookkeeping, expense tracking, invoice management, and real-time financial insights with bank-level security",
+      "stage": "Seed",
+      "website": "https://finflow.com",
+      "logo": "https://logo.clearbit.com/stripe.com",
+      "teamSize": 18,
+      "funding": "$3.5M",
+      "location": "Chicago, IL",
+      "industry": "FinTech",
+      "techStack": ["Java", "Spring Boot", "React", "MySQL"],
+      "founded": "2022",
+      "openPositions": 7
+    },
+    {
+      "id": 9,
+      "name": "GreenEnergy",
+      "description": "Clean energy marketplace connecting homeowners with solar installers, providing instant quotes, financing options, and monitoring tools to track energy savings and carbon reduction",
+      "stage": "Series B",
+      "website": "https://greenenergy.com",
+      "logo": "https://logo.clearbit.com/tesla.com",
+      "teamSize": 95,
+      "funding": "$22M",
+      "location": "Denver, CO",
+      "industry": "CleanTech",
+      "techStack": ["Python", "IoT", "React", "AWS"],
+      "founded": "2020",
+      "openPositions": 11
+    },
+    {
+      "id": 10,
+      "name": "SocialHub",
+      "description": "Next-generation social media management platform with AI-powered content creation, multi-platform scheduling, analytics, and influencer collaboration tools for brands and creators",
+      "stage": "Series A",
+      "website": "https://socialhub.com",
+      "logo": "https://logo.clearbit.com/buffer.com",
+      "teamSize": 40,
+      "funding": "$7M",
+      "location": "Los Angeles, CA",
+      "industry": "Social Media",
+      "techStack": ["Node.js", "React", "MongoDB", "Redis"],
+      "founded": "2021",
+      "openPositions": 8
+    }
+  ]
+}

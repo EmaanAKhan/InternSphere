@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternSphere - Privacy-First Internship Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Landing Page (Before Authentication) -->
+    <div id="landing-page">
+        <nav class="landing-nav">
+            <div class="nav-container">
+                <div class="nav-logo">InternSphere</div>
+                <div class="auth-buttons">
+                    <button onclick="openSignupModal()" class="auth-btn">Sign Up</button>
+                    <button onclick="openLoginModal()" class="auth-btn login-btn">Login</button>
+                </div>
+            </div>
+        </nav>
+
+        <div class="landing-hero">
+            <h1>Find Your Perfect Internship</h1>
+            <p>Privacy-first, skill-based matching for internships, courses, and startups</p>
+            <div class="landing-actions">
+                <button onclick="openSignupModal()" class="cta-btn primary">Get Started</button>
+                <button onclick="openLoginModal()" class="cta-btn secondary">Already have an account?</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Dashboard (After Authentication) -->
+    <div id="main-dashboard" style="display: none;">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">InternSphere</div>
+                <ul class="nav-menu">
+                    <li><a href="#home" onclick="showSection('home')">Home</a></li>
+                    <li><a href="#internships" onclick="showSection('internships')">Internships</a></li>
+                    <li><a href="#courses" onclick="showSection('courses')">Courses</a></li>
+                    <li><a href="#startups" onclick="showSection('startups')">Startups</a></li>
+                    <li id="user-menu">
+                        <span id="user-name"></span>
+                        <button onclick="openProfileModal()" class="profile-btn">Profile</button>
+                        <button onclick="logout()" class="logout-btn">Logout</button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <main>
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <div class="hero">
+                    <h1>Welcome Back!</h1>
+                    <p>Your personalized internship dashboard</p>
+                </div>
+                
+                <div id="recommendations" class="recommendations">
+                    <h2>Personalized Recommendations</h2>
+                    <p>Based on your skills and preferences</p>
+                    <div id="recommendations-list"></div>
+                </div>
+                
+                <div class="trending-section">
+                    <h2>Trending Internships</h2>
+                    <div id="trending-carousel" class="carousel"></div>
+                </div>
+                
+                <div class="top-companies">
+                    <h2>Top Companies</h2>
+                    <div id="companies-grid" class="grid"></div>
+                </div>
+            </section>
+
+            <!-- Internships Section -->
+            <section id="internships" class="section">
+                <h2>Available Internships</h2>
+                <div id="internships-grid" class="grid"></div>
+            </section>
+
+            <!-- Courses Section -->
+            <section id="courses" class="section">
+                <h2>Learning Courses</h2>
+                <div id="courses-grid" class="grid"></div>
+            </section>
+
+            <!-- Startups Section -->
+            <section id="startups" class="section">
+                <h2>Startup Opportunities</h2>
+                <div id="startups-grid" class="grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content signup-modal">
+            <span class="close" onclick="closeSignupModal()">&times;</span>
+            <div class="signup-header">
+                <h2>Join InternSphere</h2>
+                <p>Create your account to get personalized internship recommendations</p>
+            </div>
+            
+            <div class="signup-steps">
+                <div class="step active" id="step1">
+                    <span class="step-number">1</span>
+                    <span class="step-text">Personal Info</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" id="step2">
+                    <span class="step-number">2</span>
+                    <span class="step-text">Skills</span>
+                </div>
+            </div>
+            
+            <form id="signupForm">
+                <!-- Step 1: Personal Information -->
+                <div id="signup-step-1" class="signup-step active">
+                    <h3>Tell us about yourself</h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" required maxlength="50" placeholder="John">
+                        </div>
+                        
+                        <div class="form-group half">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" required maxlength="50" placeholder="Doe">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signupEmail">Email Address *</label>
+                        <input type="email" id="signupEmail" required placeholder="john.doe@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signupPassword">Create Password *</label>
+                        <input type="password" id="signupPassword" required placeholder="Enter a strong password">
+                        <div class="password-requirements">
+                            <small>Password must contain:</small>
+                            <ul>
+                                <li id="req-length">At least 8 characters</li>
+                                <li id="req-upper">One uppercase letter</li>
+                                <li id="req-lower">One lowercase letter</li>
+                                <li id="req-number">One number</li>
+                                <li id="req-symbol">One special character</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="next-btn" onclick="goToStep2()">Next: Select Skills</button>
+                </div>
+                
+                <!-- Step 2: Skills Selection -->
+                <div id="signup-step-2" class="signup-step">
+                    <h3>What are your skills?</h3>
+                    <p>Click on skills to select them, then choose your experience level.</p>
+                    
+                    <div class="skills-panel">
+                        <div id="skills-list" class="skills-list"></div>
+                    </div>
+                    
+                    <div class="selected-skills">
+                        <h4>Selected Skills (<span id="skill-count">0</span>)</h4>
+                        <div id="selected-skills-display"></div>
+                    </div>
+                    
+                    <div class="signup-actions">
+                        <button type="button" class="back-btn" onclick="goToStep1()">Back</button>
+                        <button type="submit" class="create-account-btn" disabled>Create Account</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <h2>Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email:</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="loginPassword">Password:</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                
+                <button type="submit">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" onclick="closeLoginModal(); openSignupModal();">Sign up here</a></p>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeProfileModal()">&times;</span>
+            <div class="profile-header">
+                <h2>My Profile</h2>
+                <div class="profile-avatar">
+                    <span id="profile-initials"></span>
+                </div>
+            </div>
+            
+            <div id="profile-info">
+                <div class="profile-section">
+                    <h3>Personal Information</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <label>Name:</label>
+                            <p id="profile-name"></p>
+                        </div>
+                        
+                        <div class="info-item">
+                            <label>Email:</label>
+                            <p id="profile-email"></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="profile-section">
+                    <h3>Skills & Expertise</h3>
+                    <div id="profile-skills" class="skills-tags"></div>
+                    <button onclick="editProfile()" class="edit-btn">Update Skills</button>
+                </div>
+            </div>
+            
+            <div id="profileEditForm" class="profile-edit" style="display: none;">
+                <h3>Update Your Skills</h3>
+                <div class="skills-panel">
+                    <div id="edit-skills-list" class="skills-list"></div>
+                </div>
+                
+                <div class="edit-actions">
+                    <button type="button" onclick="saveProfile()" class="save-btn">Save Changes</button>
+                    <button type="button" onclick="cancelEdit()" class="cancel-btn">Cancel</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
